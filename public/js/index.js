@@ -44,16 +44,22 @@ while(/[/*%$?]/.test(y) || y.split("@").length !== 2){
 }
 console.log("your email is " + y);
 
+console.log("----------age------------");
+let z = Number(prompt("how old are u").trim())
+while (y.includes(" ") || isNaN(z)) {
+  console.log("khassek tktab ghir ar9am");
+  z = Number(prompt("how old are u").trim())
+  
+}
+while (z==0 || z.length>3) {
+  console.log(" age dyalk khasso ikon logic");
+  z=Number(prompt("how old are u").trim())
+  console.log("your age is " + z);
+}
 console.log("----------password------------");
   
 }else if(ask== "logging in"){
   
-  
-  
-
-  
-  
-
 }else if ( ask == " exit"){
   
 
