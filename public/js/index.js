@@ -57,6 +57,12 @@ while (z==0 || z.length>3) {
   console.log("your age is " + z);
 }
 console.log("----------password------------");
+let r = prompt("add password").trim().toLocaleLowerCase()
+while (r.includes(" ") || !/[/*%$?]/.test(r) || r.length < 8 ) {
+  console.log("darori password dyalk ikon min 8 caractere w darori chi caractere whd");
+  r = prompt("3wed dir  password").trim().toLocaleLowerCase()  
+}
+console.log("your name is  " + x + " and your email is " + y + " and your age is "+ z);
   
 }else if(ask== "logging in"){
   
