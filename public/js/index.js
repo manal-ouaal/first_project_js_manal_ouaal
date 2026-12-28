@@ -1,9 +1,9 @@
  let signing= [
     {
-nom:[],
-age:"",
-email:"",
-pass :"",
+nom :"",
+age :"",
+email :"",
+pass :"" ,
 money:500
     }
  ]
@@ -26,10 +26,8 @@ let ask = prompt(" choose between signing up, logging in, or changing the passwo
         console.log(" makhaskch dir caracter");
             x =prompt("entre full name").trim()
     }
-   signing[0].nom.push(x);
-console.log( " your name is " + signing[0].nom);
-alert("Welcome " + signing[0].nom);
 
+console.log( " your name is " + signing[0].nom);
 console.log("----------email------------");
 
 let y = prompt("entre your email").trim().toLocaleLowerCase()
@@ -63,8 +61,17 @@ while (r.includes(" ") || !/[/*%$?]/.test(r) || r.length < 8 ) {
   r = prompt("3wed dir  password").trim().toLocaleLowerCase()  
 }
 console.log("your name is  " + x + " and your email is " + y + " and your age is "+ z);
+signing[0].nom = x;
+signing[0].email = y;
+signing[0].age = z;
+signing[0].pass = r;
+console.log(signing);
+
+console.log("---------------login----------------");
+
   
 }else if(ask== "logging in"){
+  
   
 }else if ( ask == " exit"){
   
