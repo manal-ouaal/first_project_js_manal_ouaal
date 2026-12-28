@@ -8,12 +8,15 @@ money:500
     }
  ]
 
-let ask = prompt(" choose between signing up, logging in, or changing the password ?")
- if (ask=="signing up") {
-   let x = prompt("entre full name").trim()
+  
+  let ask = prompt(" choose between signing up, logging in, or exit ?")
+  
+  
+  if (ask=="signing up") {
+    let x = prompt("entre full name").trim()
    while (x.length<5){
      console.log("khassek tktab ktar mn 5 caractere");
-      x =prompt("entre full name").trim()
+     x =prompt("entre full name").trim()
      
     } 
     while (x !== x.charAt(0).toUpperCase()+ x.slice(1).toLocaleLowerCase () ) {
@@ -69,13 +72,30 @@ console.log(signing);
 
 console.log("---------------login----------------");
 
-  
+
 }else if(ask== "logging in"){
+  let ask= prompt (" entre your email")
+  if (ask!=signing[0].email) {
+    alert("your email is incorect")
+    ask= prompt (" entre your email again")
+    
+  }else{
+    console.log("good now dkhel password");
+    
+  }
+  let ask2 =prompt (" entre your password")
+  if (ask2!= signing[0].pass ) {
+    alert("your password is incorect")
+    ask2 =prompt (" entre your password again")
+    console.log(signing);
+  }else{
+    console.log("you welcome " + signing[0].nom + "in your account" );
+
+  }
   
   
 }else if ( ask == " exit"){
   
-
   }else{
   console.log("m3dnach had service ");
   
@@ -83,4 +103,7 @@ console.log("---------------login----------------");
 
 
 
+
  
+
+  
