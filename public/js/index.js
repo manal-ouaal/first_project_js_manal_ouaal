@@ -21,27 +21,46 @@ let ask = prompt(" choose between signing up, logging in, or changing the passwo
       x =prompt("entre full name").trim()
     }
     
-    while(x.includes(" ")){
-      console.log("mkhssekch dir espace");
-      x =prompt("entre full name").trim()
-      
-    }
+    
     while(/[/*%$?]/.test(x)){
         console.log(" makhaskch dir caracter");
             x =prompt("entre full name").trim()
     }
    signing[0].nom.push(x);
-// console.log(signing[0].nom);
+console.log( " your name is " + signing[0].nom);
 alert("Welcome " + signing[0].nom);
 
- }else if(ask== "logging in"){
+console.log("----------email------------");
 
- }else if ( ask == " exit"){
+let y = prompt("entre your email").trim().toLocaleLowerCase()
+while (y.includes(" ") || y.length < 10 ) {
+  console.log("dakhel 10caractere bla mdir espace")
+  y = prompt("entre your email").trim().toLocaleLowerCase()
+  
+}
+while(/[/*%$?]/.test(y) || y.split("@").length !== 2){
+  console.log(" darori tkon @ whda f email dyalk w mykon m3aha ta caractere whd khoor ")
+  y =prompt("entre your email").trim().toLocaleLowerCase()
+}
+console.log("your email is " + y);
 
- }else{
+console.log("----------password------------");
+  
+}else if(ask== "logging in"){
+  
+  
+  
+
+  
+  
+
+}else if ( ask == " exit"){
+  
+
+  }else{
   console.log("m3dnach had service ");
   
- }
+}
 
 
 
